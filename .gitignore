@@ -1,0 +1,9 @@
+__pycache__/
+.vscode/
+dataset/
+app_pruebita.py
+train.py
+organizar.py
+modelo_etapa1.keras
+modelo_finetuning.keras
+modelo.tflite
